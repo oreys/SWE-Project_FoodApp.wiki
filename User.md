@@ -1,11 +1,11 @@
 # User Section
 ## Contents:
-* Introduction
-* Getting Started
-* How To
-    * Add a Recipe
-    * Add an Ingredient
-    * Search For Recipes
+* [Introduction](Introduction)
+* [Getting Started](Getting Started)
+* [How To](How To)
+    * [Add a Recipe](Add a Recipe)
+    * [Add an Ingredient](Add an Ingredient)
+    * [Search For Recipes](Search For Recipes)
 ## Introduction 
 This is the section for users. It contains information on how to use the program.
 
@@ -35,3 +35,5 @@ The ingredient can now be used in a new recipe!
 1. Click on the button [Search Recipe] on the left side of the window.
 2. Select an ingredient for which you want to search for recipes in the drop down menu. To add another ingredient to your search click [Add Another Ingredient].
 3. When you have selected all ingredients you wish to search recipes for click [Search For Recipes].
+The results of your search will be shown.
+4. Click on a recipe to view its full information.
