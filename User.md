@@ -1,7 +1,7 @@
 # User Section
 ## Contents:
-* [[Introduction|Introduction]]
-* [[Getting Started|Getting Started]]
+* Introduction
+* Getting Started
 * How To
     * Add a Recipe
     * Add an Ingredient
