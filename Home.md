@@ -1,12 +1,12 @@
 Welcome to the project wiki for our FoodApp!
 # Content
 * [[User|User]]
-    * Introduction
-    * Getting Started
-    * How To
-        * Add a Recipe
-        * Add an Ingredient
-        * Search For Recipes
+    * [Introduction](Introduction)
+    * [Getting Started](Getting%20Started)
+    * [How To](How%20To)
+        * [Add a Recipe](Add%20a%20Recipe)
+        * [Add an Ingredient](Add%20an%20Ingredient)
+        * [Search For Recipes](Search%20For%20Recipes)
 
 --------------------------------------------------------------------------------------
 
