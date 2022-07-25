@@ -38,3 +38,4 @@ The ingredient can now be used in a new recipe!
 3. When you have selected all ingredients you wish to search recipes for click [Search For Recipes].
 The results of your search will be shown.
 4. Click on a recipe to view its full information.
+To start a new search, close the App and start it again.
