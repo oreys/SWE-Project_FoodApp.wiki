@@ -1,5 +1,3 @@
-#Developer
-
 ## Contents:
 * [Introduction](Introduction)
 * [Sequence Diagram for Search for Recipes](Sequence%20Diagram%20for%20Search%20for%20Recipes)
