@@ -1,9 +1,9 @@
 ## Contents:
-* [Introduction](Introduction)
-* [Sequence Diagram for Search for Recipes](Sequence%20Diagram%20for%20Search%20for%20Recipes)
-* [Class Diagram](Class%20Diagram)
-* [Class Documentation](Class%20Documentation)
-* [References](References)
+* Introduction
+* Sequence Diagram for Search for Recipes
+* Class Diagram
+* Class Documentation
+* References
 
 ## Introduction
 This is the section for developers. It contains information about the program and its source code.
