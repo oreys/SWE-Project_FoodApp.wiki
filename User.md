@@ -1,11 +1,11 @@
 # User Section
 ## Contents:
-* [Introduction](Introduction)
-* [Getting Started](Getting_Started)
-* [How To](How%20To)
-    * [Add a Recipe](Add%20a%20Recipe)
-    * [Add an Ingredient](Add%20an%20Ingredient)
-    * [Search For Recipes](Search%20For%20Recipes)
+* Introduction
+* Getting Started
+* How To
+    * Add a Recipe
+    * Add an Ingredient
+    * Search For Recipes
 
 ## Introduction 
 This is the section for users. It contains information on how to use the program.
