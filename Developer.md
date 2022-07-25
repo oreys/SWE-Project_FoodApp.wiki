@@ -3,6 +3,7 @@
 * Sequence Diagram for Search for Recipes
 * Class Diagram
 * Class Documentation
+* Tests
 * References
 
 ## Introduction
@@ -17,6 +18,9 @@ This is the section for developers. It contains information about the program an
 
 
 # Class Documentation
+
+# Tests
+Tests for this program can be found in the Tests folder of the git repository. Tests are easily executeable with nUnit and Visual Studio. 
 
 # References
 
