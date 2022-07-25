@@ -1,6 +1,6 @@
 Welcome to the project wiki for our FoodApp!
 # Content
-* User
+* [[User|User]]
     * Introduction
     * Getting Started
     * How To
@@ -10,7 +10,7 @@ Welcome to the project wiki for our FoodApp!
 
 --------------------------------------------------------------------------------------
 
-* Developer
+* [[Developer|Developer]]
     * Introduction
     * Activity Diagram
     * Class Diagram
