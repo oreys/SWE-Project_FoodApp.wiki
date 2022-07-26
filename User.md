@@ -37,5 +37,5 @@ The ingredient can now be used in a new recipe!
 2. Select an ingredient for which you want to search for recipes in the drop down menu. To add another ingredient to your search click [Add Another Ingredient].
 3. When you have selected all ingredients you wish to search recipes for click [Search For Recipes].
 The results of your search will be shown.
-4. Click on a recipe to view its full information.
+4. Click on the name of a recipe to view its full information.
 To start a new search, close the App and start it again.
