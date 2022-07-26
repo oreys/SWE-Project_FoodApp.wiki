@@ -18,6 +18,7 @@ This is the section for developers. It contains information about the program an
 
 
 # Class Documentation
+To access the class documentation, click on the Class_Documentation folder of this repository. Then find the file index.html and open it. The class documentaion will open in your web browser.
 
 # Tests
 Tests for this program can be found in the Tests folder of the git repository. Tests are easily executeable with nUnit and Visual Studio. 
