@@ -11,7 +11,7 @@
 This is the section for users. It contains information on how to use the program.
 
 ## Getting Started
-1. Download FoodApp.exe from our github page.
+1. Download FoodApp files from our github page from our releases and unzip them if necessary.
 2. Double click on the executeable.
 3. The program will start and open in a new window.
 
